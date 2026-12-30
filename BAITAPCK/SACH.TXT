@@ -1,0 +1,1 @@
+SGK;SGK01;Truyen Kieu;Nguyen Du;1945;25000.0;100;true
